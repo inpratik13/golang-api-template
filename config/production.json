@@ -1,0 +1,17 @@
+{
+  "db_connection_string": "mongodb://production-db:27017",
+  "port": ":8080",
+  "jwt_secret": "production_secret_key",
+  "api_base_path": "/api",
+  "db_name": "flashfull_production",
+  "db_client": "MongoDB",
+  "smtp": {
+    "enable": true,
+    "host": "smtp.example.com",
+    "port": 587,
+    "username": "user",
+    "password": "password",
+    "sender": "sender@example.com"
+  },
+  "hostname": "https://prod.example.com"
+}

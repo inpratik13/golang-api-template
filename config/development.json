@@ -1,0 +1,17 @@
+{
+  "db_connection_string": "mongodb://localhost:27017",
+  "port": ":8080",
+  "jwt_secret": "my_secret_key",
+  "api_base_path": "/api",
+  "db_name": "cuset",
+  "db_client": "MongoDB",
+  "smtp": {
+    "enable": false,
+    "host": "smtp.example.com",
+    "port": 587,
+    "username": "user",
+    "password": "password",
+    "sender": "sender@example.com"
+  },
+  "hostname": "http://localhost:8080"
+}
